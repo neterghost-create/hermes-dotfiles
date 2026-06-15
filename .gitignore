@@ -1,0 +1,22 @@
+# === Ignore everything by default ===
+*
+
+# === Whitelist: only track these ===
+!.gitignore
+!config.yaml
+!SOUL.md
+!cron/jobs.json
+!memories/MEMORY.md
+!memories/USER.md
+!profiles/
+!profiles/default/
+!profiles/default/personas/
+!profiles/default/personas/nyx.md
+
+# Safety: never commit secrets even if whitelisted
+.env
+.env.*
+auth.json
+*.bak
+*.bak.*
+*.backup*
