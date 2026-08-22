@@ -12,6 +12,8 @@
 !profiles/default/
 !profiles/default/personas/
 !profiles/default/personas/nyx.md
+!skills/
+!skills/**
 
 # Safety: never commit secrets even if whitelisted
 .env
